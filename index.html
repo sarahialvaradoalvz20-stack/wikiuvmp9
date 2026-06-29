@@ -1,0 +1,249 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Wiki uvm | Inspirando el aprendizaje</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Oxygen:wght@400;700&family=PT+Sans+Narrow:wght@700&family=Roboto:wght@300;400;500;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <svg class="svg-sprite" aria-hidden="true">
+    <symbol id="icon-home" viewBox="0 0 24 24"><path d="M3 11.5 12 4l9 7.5"/><path d="M5.5 10.5V20h13v-9.5"/><path d="M9.5 20v-6h5v6"/></symbol>
+    <symbol id="icon-search" viewBox="0 0 24 24"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m16 16 4.5 4.5"/></symbol>
+    <symbol id="icon-user" viewBox="0 0 24 24"><circle cx="12" cy="8" r="4"/><path d="M4.5 21a7.5 7.5 0 0 1 15 0"/></symbol>
+    <symbol id="icon-users" viewBox="0 0 24 24"><circle cx="9" cy="8" r="3.2"/><circle cx="17" cy="9" r="2.5"/><path d="M3.5 20a5.5 5.5 0 0 1 11 0"/><path d="M14.5 19a4.2 4.2 0 0 1 6 0"/></symbol>
+    <symbol id="icon-help" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M9.8 9a2.5 2.5 0 1 1 3.9 2c-1.1.8-1.7 1.4-1.7 2.8"/><path d="M12 17.5h.01"/></symbol>
+    <symbol id="icon-book" viewBox="0 0 24 24"><path d="M4 5.5A3.5 3.5 0 0 1 7.5 2H20v17H7.5A3.5 3.5 0 0 0 4 22V5.5Z"/><path d="M4 5.5A3.5 3.5 0 0 1 7.5 2H20"/><path d="M8 6h8"/><path d="M8 10h6"/></symbol>
+    <symbol id="icon-bulb" viewBox="0 0 24 24"><path d="M8.2 14.5a6.5 6.5 0 1 1 7.6 0c-.7.5-1 1.2-1 2H9.2c0-.8-.3-1.5-1-2Z"/><path d="M9.5 19h5"/><path d="M10.5 22h3"/><path d="M12 3V1.5"/><path d="M4.8 5.2 3.7 4.1"/><path d="M19.2 5.2l1.1-1.1"/></symbol>
+    <symbol id="icon-cursor" viewBox="0 0 24 24"><path d="M5 3 18.5 14l-6.2 1.1 3.1 5.4-2.9 1.6-3.1-5.4L5 21V3Z"/></symbol>
+    <symbol id="icon-sitemap" viewBox="0 0 24 24"><rect x="9" y="3" width="6" height="5" rx="1"/><rect x="3" y="16" width="6" height="5" rx="1"/><rect x="15" y="16" width="6" height="5" rx="1"/><path d="M12 8v4H6v4"/><path d="M12 12h6v4"/></symbol>
+    <symbol id="icon-nav" viewBox="0 0 24 24"><path d="M4 5h16"/><path d="M4 12h10"/><path d="M4 19h16"/><path d="m16 10 3 2-3 2"/></symbol>
+    <symbol id="icon-palette" viewBox="0 0 24 24"><path d="M12 3a9 9 0 0 0 0 18h1.5a2.5 2.5 0 0 0 0-5H12a1.8 1.8 0 0 1 0-3.6h2.7A6.2 6.2 0 0 0 12 3Z"/><circle cx="7.7" cy="10" r=".6"/><circle cx="9.8" cy="6.8" r=".6"/><circle cx="13.5" cy="6.7" r=".6"/></symbol>
+    <symbol id="icon-code" viewBox="0 0 24 24"><path d="m8 8-4 4 4 4"/><path d="m16 8 4 4-4 4"/><path d="m14 4-4 16"/></symbol>
+  </svg>
+
+  <header class="site-header">
+    <div class="container header-top">
+      <a class="brand" href="#inicio" aria-label="Ir al inicio">
+        <span class="brand-icon" aria-hidden="true">
+          <img src="Universidad-Del-Valle-de-Mexico-Logo.png" alt="">
+        </span>
+        <span class="brand-text">
+          <strong>WIKI UVM</strong>
+          <small>Inspirando el aprendizaje</small>
+        </span>
+      </a>
+
+      <form class="search-box" role="search">
+        <label class="visually-hidden" for="search">Buscar en la wiki</label>
+        <input id="search" type="search" placeholder="Buscar en la wiki..." />
+        <button type="submit" aria-label="Buscar"><svg><use href="#icon-search"></use></svg></button>
+      </form>
+
+      <div class="header-actions" aria-label="Accesos rápidos">
+        <a href="#ayuda"><svg><use href="#icon-help"></use></svg>Ayuda</a>
+        <a href="#comunidad"><svg><use href="#icon-users"></use></svg>Comunidad</a>
+        <a class="btn btn-primary btn-small" href="#ingresar"><svg><use href="#icon-user"></use></svg>Ingresar</a>
+      </div>
+    </div>
+
+    <nav class="main-nav" aria-label="Navegación principal">
+      <div class="container nav-track">
+        <a class="active" href="#inicio"><svg><use href="#icon-home"></use></svg>Inicio</a>
+        <a href="#ux">UX</a>
+        <a href="#web">Diseño Web</a>
+        <a href="#thinking">Design Thinking</a>
+        <a href="#dcu">DCU</a>
+        <a href="#interaccion">Interacción</a>
+        <a href="#arquitectura">Arquitectura Web</a>
+        
+      </div>
+    </nav>
+  </header>
+
+  <main id="inicio">
+    <section class="hero">
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <h1>Bienvenido a Wiki UVM</h1>
+          <p class="hero-lead">Conocimientos y herramientas para el diseño centrado en el usuario</p>
+          <p>Explora conceptos, guías y herramientas que te ayudarán a desarrollar habilidades en diseño digital y experiencia de usuario.</p>
+          <a class="btn btn-primary" href="#categorias"><svg><use href="#icon-book"></use></svg>Explorar contenidos</a>
+        </div>
+
+        <div class="hero-art" aria-hidden="true">
+          <img src="Digital-Library.png" width="370" alt="">
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="categorias">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <h2>Explora por tema</h2>
+            <p>Selecciona un área para ver la información.</p>
+          </div>
+          <button class="btn btn-secondary" type="button">Filtros</button>
+        </div>
+
+        <div class="content-layout">
+          <div class="topic-grid">
+            <article class="topic-card">
+              <svg><use href="#icon-user"></use></svg>
+              <h3>Experiencia de Usuario</h3>
+              <p>Conceptos fundamentales de UX, principios de usabilidad y buenas prácticas para mejorar la experiencia digital.</p>
+              <a href="Experiencia de usuario.html">Ver tema <span aria-hidden="true">›</span></a>
+            </article>
+            <article class="topic-card">
+              <svg><use href="#icon-code"></use></svg>
+              <h3>Diseño Web</h3>
+              <p>Guías de HTML, CSS y diseño responsivo para crear sitios web funcionales y atractivos.</p>
+              <a href="diseno web.html">Ver tema <span aria-hidden="true">›</span></a>
+            </article>
+            <article class="topic-card">
+              <svg><use href="#icon-bulb"></use></svg>
+              <h3>Design Thinking</h3>
+              <p>Metodología centrada en las personas para generar ideas innovadoras y resolver problemas.</p>
+              <a href="design thinking.html">Ver tema <span aria-hidden="true">›</span></a>
+            </article>
+            <article class="topic-card">
+              <svg><use href="#icon-users"></use></svg>
+              <h3>Diseño Centrado en el Usuario</h3>
+              <p>Técnicas de investigación, pruebas y evaluación para comprender las necesidades de los usuarios.</p>
+              <a href="diseno centrado en el usuario.html">Ver tema <span aria-hidden="true">›</span></a>
+            </article>
+            <article class="topic-card">
+              <svg><use href="#icon-cursor"></use></svg>
+              <h3>Diseño de Interacción</h3>
+              <p>Principios para diseñar interfaces intuitivas que faciliten la navegación y el uso de productos digitales.</p>
+              <a href="diseno de interaccion.html">&nbsp;Ver tema <span aria-hidden="true">›</span></a>
+            </article>
+            <article class="topic-card">
+              <svg><use href="#icon-sitemap"></use></svg>
+              <h3>Arquitectura de la Información</h3>
+              <p>Organización y estructura del contenido para mejorar la busqueda y comprensión de la información.</p>
+              <a href="arquitectura de la informacion.html">Ver tema <span aria-hidden="true">›</span></a>
+            </article>
+          </div>
+
+          <aside class="sidebar" aria-label="Barra lateral de apoyo">
+            <h2>Artículos recientes</h2>
+            <article>
+              <h3>¿Qué es UX?</h3>
+              <p>Introducción a la experiencia de usuario y su importancia.</p>
+              <time datetime="2026-05-12">07 may 2026</time>
+				<a class="sidebar-link" href="https://www.youtube.com/watch?v=rKQ1qdD1hrE" target="_blank">
+    Ver video
+</a>
+            </article>
+            <article>
+              <h3>Buena vs Mala UX</h3>
+              <p>Ejemplos prácticos de interfaces efectivas e ineficientes.</p>
+              <time datetime="2026-05-10">09 may 2026</time>
+				<a class="sidebar-link" href="https://seahawkmedia.com/es/wordpress/mala-experiencia-de-usuario/#Real-Worldples_ofExamBad___UX" target="_blank">
+    Ver artículo
+</a>
+            </article>
+            <article>
+              <h3>La importancia del diseño UI/UX</h3>
+              <p>Descubre la importancia del diseño UI/UX y cómo influye en la experiencia, satisfacción y fidelización de los usuarios..</p>
+              <time datetime="2026-05-08">10 may 2026</time>
+            </article>
+            <a class="sidebar-link" href="https://octet.design/journal/importance-of-ui-ux-design/" target="_blank">
+    Ver artículo
+</a>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-soft" id="articulos">
+      <div class="container">
+        <div class="section-title-only">
+          <h2>Artículos recomendados</h2>
+          <p>Lecturas recomendadas para comenzar tu aprendizaje en diseño.</p>
+        </div>
+
+        <div class="article-grid">
+          <article class="article-card">
+            <img src="4944051.png" width="250" alt="">
+            <div class="article-body">
+              <h3>Errores comunes en el diseño web</h3>
+              <p>Diseño Web · 6 min de lectura</p>
+              <a href="https://www.nngroup.com/articles/top-10-mistakes-web-design/" target="_blank">
+    Ver artículo <span aria-hidden="true">›</span>
+</a>
+            </div>
+          </article>
+          <article class="article-card">
+            <img src="accesibilidad-web.png" width="400" height="250" alt="">
+            <div class="article-body">
+              <h3>Cómo mejorar la accesibilidad de una interfaz</h3>
+              <p>UX · 5 min de lectura</p>
+              <a href="https://www.w3.org/WAI/fundamentals/accessibility-intro/es" target="_blank">
+    Ver artículo <span aria-hidden="true">›</span>
+</a>
+            </div>
+          </article>
+          <article class="article-card">
+           <img src="4329131.png" width="250" alt="">
+            <div class="article-body">
+              <h3>Wireframes: del boceto al prototipo</h3>
+              <p>Diseño de interacción · 6 min de lectura</p>
+             <a href="https://cursoux.com/que-es-un-wireframe-diferencias-entre-boceto-wireframe-prototipo-y-mockup/" target="_blank">
+    Ver artículo <span aria-hidden="true">›</span>
+</a>
+            </div>
+          </article>
+          <article class="article-card">
+           <img src="1276892.png" width="250" alt="">
+            <div class="article-body">
+              <h3>Uso efectivo del color en interfaces digitales</h3>
+              <p>Creatividad · 4 min de lectura</p>
+             <a href="https://www.espacioux.com/blog/uso-del-color-en-interfaces-ux-ui" target="_blank">
+    Ver artículo <span aria-hidden="true">›</span>
+</a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div>
+        <a class="footer-brand" href="#inicio">WIKI UVM</a>
+        <p>Inspirando el aprendizaje</p>
+        <div class="socials" aria-label="Redes sociales">
+          <a href="#" aria-label="TikTok">♪</a>
+          <a href="#" aria-label="Facebook">f</a>
+          <a href="#" aria-label="Instagram">◎</a>
+          <a href="#" aria-label="X">𝕏</a>
+        </div>
+      </div>
+      <div>
+        <h2>Navegación</h2>
+        <a href="#inicio">Inicio</a>
+        <a href="#categorias">Categorías</a>
+      </div>
+      <div>
+        <h2>Recursos</h2>
+        <a href="#">Glosario</a>
+        <a href="#articulos">Artículos</a>
+        <a href="#">Guías</a>
+        <a href="#">Comunidad</a>
+      </div>
+      <div>
+        <h2>Legal</h2>
+        <p>© 2026 Wiki UVM. Todos los derechos reservados.</p>
+        <p>Política de privacidad · Términos de uso</p>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>
